@@ -7,23 +7,19 @@ class Listview1Screen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Listview1 Tipo 1'),
-      backgroundColor: Colors.amber,
-      
+      appBar: AppBar(
+        title: const Text('Listview1 Tipo 1'),
+        backgroundColor: Colors.amber,
       ),
       body: ListView(
         children: [
+          // Operador spread (...) para desestructurar la lista generada por .map() dentro de children
           ...options.map(
-                (e) => ListTile(
-                  trailing: Icon(Icons.arrow_forward_ios_outlined),
-                  title: Text(e),
-                ),
-              ).toList(),
-
-              
-          /*
-          
-*/
+            (e) => ListTile(
+              trailing: const Icon(Icons.arrow_forward_ios_outlined), // Icono a la derecha
+              title: Text(e),
+            ),
+          ).toList(),
         ],
       ),
     );

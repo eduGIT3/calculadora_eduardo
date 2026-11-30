@@ -2,48 +2,47 @@ import 'package:calculadora_eduardo/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 
 class CustomCardTipo1 extends StatelessWidget {
-  const new({
+  // ⚠️ ¡OJO AQUÍ! El constructor debe llamarse igual que la clase: 'const CustomCardTipo1({super.key});'
+  // Poner 'const new({...})' dará un error de compilación porque 'new' es palabra reservada.
+  const CustomCardTipo1({
     super.key,
   });
 
   @override
   Widget build(BuildContext context) {
+    // Card: Contenedor de Material Design con bordes redondeados y sombra por defecto
     return Card(
       child: Column(
         children: [
           ListTile(
+            // Usa el color primario centralizado en el tema global de la app (AppTheme)
             leading: Icon(Icons.highlight_alt_outlined, color: AppTheme.primary),
-            title: Text("Aqui va el titulo del card"),
-            subtitle: Text("Voluptate est consequat nisi commodo consectetur tempor consectetur incididunt."),
-            
+            title: const Text("Aqui va el titulo del card"),
+            subtitle: const Text("Voluptate est consequat nisi commodo consectetur tempor consectetur incididunt."),
           ),
           Padding(
             padding: const EdgeInsets.only(right: 10),
             child: Row(
-            
+              // Alinea los botones al final (derecha) del eje horizontal
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 TextButton(
-                  onPressed:() {
-                    
-                  },
+                  onPressed: () {},
                   style: TextButton.styleFrom(
-                     //Estilo boton
-                   
+                    // Aquí puedes personalizar foregroundColor (color de texto) o backgroundColor
                   ),
-                  child: Text("Ok")),
-                    TextButton(
-                  onPressed:() {
-                    
-                  },
-                   style: TextButton.styleFrom( //Estilo boton
-                    backgroundColor:Colors.red
+                  child: const Text("Ok"),
+                ),
+                TextButton(
+                  onPressed: () {},
+                  style: TextButton.styleFrom(
+                    backgroundColor: Colors.red, // Cambia el fondo del botón
                   ),
-                  child: Text("Cancelar")),
+                  child: const Text("Cancelar"),
+                ),
               ],
             ),
           )
-
         ],
       ),
     );

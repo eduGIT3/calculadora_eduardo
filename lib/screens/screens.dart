@@ -1,3 +1,5 @@
+// Centraliza todas las exportaciones de las pantallas en un solo archivo.
+// Así, en otros ficheros basta con hacer un único 'import' en lugar de 5 distintos.
 export 'package:calculadora_eduardo/screens/alert_screen.dart';
 export 'package:calculadora_eduardo/screens/card_screen.dart';
 export 'package:calculadora_eduardo/screens/home_screen.dart';
