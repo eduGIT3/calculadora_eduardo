@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 class CustomCardTipo2 extends StatelessWidget {
-  const CustomCardTipo2({super.key});
+  final String imageURL;
+  final String? nombre;
+  const CustomCardTipo2({super.key, required this.imageURL, this.nombre});
 
   @override
   Widget build(BuildContext context) {
@@ -14,18 +16,20 @@ class CustomCardTipo2 extends StatelessWidget {
       child: Column(
         children: [
           FadeInImage(
-            image: NetworkImage('https://i.redd.it/s2qbjo13ju1d1.jpg'),
+            image: NetworkImage(imageURL),
             placeholder: AssetImage('assets/jar-loading.gif'),
             width: double.infinity,
             height: 325,
             fit: BoxFit.cover,
             fadeInDuration: Duration(milliseconds: 1000), //Tardancia de la difumnación
           ),
+          if(nombre!=null)
           Container(
             padding: EdgeInsets.only(top:10,bottom: 10,right: 10),
             alignment: AlignmentDirectional.centerEnd,
-            child: Text('San bernardo'))
-
+            child: Text(nombre ?? 'Raza desconocida') // Valor nombre por defecto
+            )
+          
         ],
       ),
     );
