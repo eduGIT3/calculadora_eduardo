@@ -6,12 +6,25 @@ class AlertScreen extends StatelessWidget {
   // Método que recibe el BuildContext para poder dibujar el diálogo sobre la pantalla actual
   void displayDialog(BuildContext context) {
     showDialog(
-      barrierDismissible: true, // Si es true, permite cerrar la alerta tocando fuera de ella
+      barrierDismissible: false, // Si es true, permite cerrar la alerta tocando fuera de ella
       context: context, 
       builder: (context) {
         return AlertDialog( // Widget nativo estilo Material Design para ventanas emergentes
           title: const Text('Alerta'),
-          content: const Text('Contenido del mensaje de alerta'),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(10)),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Text('Contenido del mensaje de alerta'),
+              SizedBox(height: 20,),
+              FlutterLogo(size: 100,)
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context), 
+              child: Text('Cancelar'))
+          ],
           // Ojo: aquí faltaría la propiedad 'actions: []' para botones de Aceptar/Cancelar
         );
       }

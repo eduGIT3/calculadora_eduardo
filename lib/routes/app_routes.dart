@@ -12,10 +12,11 @@ class AppRoutes {
       MenuOption(route: 'listview2', icon: Icons.list_alt_outlined, name: 'List View 2', screen: Listview2Screen()),
       MenuOption(route: 'alert', icon: Icons.add_alert, name: 'Alert', screen: AlertScreen()),
       MenuOption(route: 'card', icon: Icons.car_crash, name: 'Card', screen: CardScreen()),
+      MenuOption(route: 'avartar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
   ];
 
 
-  static  Map<String, Widget Function(BuildContext) > getAppRoutes(){
+  static  Map<String, Widget Function(BuildContext)> getAppRoutes(){
     Map<String, Widget Function(BuildContext)>AppRoutes={};
       for(final option in MenuOptions){
         AppRoutes.addAll({option.route:(BuildContext context) => option.screen});
