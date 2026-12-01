@@ -21,6 +21,7 @@ class AvatarScreen extends StatelessWidget {
         child: CircleAvatar(
           maxRadius: 150,
           backgroundImage: NetworkImage('https://i.3djuegos.com/juegos/16751/grand_theft_auto_vi/fotos/ficha/grand_theft_auto_vi-5959273.webp'),
+          
         ),
       ),
     );

@@ -13,6 +13,7 @@ class AppRoutes {
       MenuOption(route: 'alert', icon: Icons.add_alert, name: 'Alert', screen: AlertScreen()),
       MenuOption(route: 'card', icon: Icons.car_crash, name: 'Card', screen: CardScreen()),
       MenuOption(route: 'avartar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
+      MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: AnimatedScreen()),
   ];
 
 
