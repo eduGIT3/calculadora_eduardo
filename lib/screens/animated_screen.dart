@@ -38,7 +38,7 @@ class _AnimatedScreenState extends State<AnimatedScreen> {
         onPressed: (){
           
           setState(() {
-            var altura = Random().nextInt(100)+50;
+            var altura = Random().nextInt(100)+50; // Value is >= 50 and < 150.
       var anchura = Random().nextInt(100)+50;
       var num1 = Random().nextInt(256);
       var num2 = Random().nextInt(256);

@@ -6,7 +6,8 @@ class AppTheme {
 
     static final ThemeData lightTheme = ThemeData.light().copyWith(
         appBarTheme: AppBarTheme(
-          backgroundColor: primary
+          backgroundColor: primary,
+        
           ),
         listTileTheme: ListTileThemeData(
           iconColor: primary
@@ -28,6 +29,31 @@ class AppTheme {
               borderRadius: BorderRadiusGeometry.zero
             )
           )
+        ),
+
+
+        inputDecorationTheme: const InputDecorationThemeData(
+            floatingLabelStyle: TextStyle(color: primary),
+            enabledBorder: OutlineInputBorder(
+              borderSide: BorderSide(color: primary, ),
+              borderRadius: BorderRadius.only(
+                bottomLeft: Radius.circular(20),
+                topRight: Radius.circular(20)
+              )
+            ),
+            focusedBorder: OutlineInputBorder(
+              borderSide: BorderSide(color: primary, ),
+              borderRadius: BorderRadius.only(
+                bottomLeft: Radius.circular(20),
+                topRight: Radius.circular(20)
+              )
+            ),
+            border: OutlineInputBorder(
+              borderRadius: BorderRadius.only(
+                bottomLeft: Radius.circular(20),
+                topRight: Radius.circular(20)
+              )
+            )
         )
       ); 
 

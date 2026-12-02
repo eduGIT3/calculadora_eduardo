@@ -7,3 +7,5 @@ export 'package:calculadora_eduardo/screens/listview1_screen.dart';
 export 'package:calculadora_eduardo/screens/listview2_screen.dart';
 export 'package:calculadora_eduardo/screens/avatar_screen.dart';
 export 'package:calculadora_eduardo/screens/animated_screen.dart';
+export 'package:calculadora_eduardo/screens/input_screen.dart';
+export 'package:calculadora_eduardo/screens/slider_screen.dart';
